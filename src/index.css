@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply overflow-x-hidden;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    /* Hide scrollbar for Chrome, Safari and Opera */
+    scrollbar-width: none;
+  }
+
+  html::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Hide scrollbar for all elements */
+  *::-webkit-scrollbar {
+    display: none;
+  }
+
+  body {
+    @apply bg-bg-dark font-space-grotesk text-text-secondary;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-outfit text-text-primary;
+  }
+}
+
+@layer components {
+  /* Primary CTA Button */
+  .btn-primary {
+    @apply px-6 py-2 bg-primary text-white rounded-lg font-semibold
+           hover:bg-[#515fd9] transition-all duration-200
+           focus:outline-none focus:ring-2 focus:ring-primary/50;
+  }
+
+  /* Secondary Button */
+  .btn-secondary {
+    @apply px-6 py-2 bg-secondary text-white rounded-lg font-semibold
+           hover:bg-[#7c3aed] transition-all duration-200
+           focus:outline-none focus:ring-2 focus:ring-secondary/50;
+  }
+
+  /* Accent Button (AI) */
+  .btn-accent {
+    @apply px-6 py-2 bg-accent text-white rounded-lg font-semibold
+           hover:bg-[#0891b2] transition-all duration-200
+           focus:outline-none focus:ring-2 focus:ring-accent/50;
+  }
+
+  /* Card Base Styles */
+  .card-base {
+    @apply rounded-lg border backdrop-blur-md transition-all duration-200;
+  }
+
+  .card-research {
+    @apply bg-card-research/10 border-card-research/30 text-card-research;
+  }
+
+  .card-insight {
+    @apply bg-card-insight/10 border-card-insight/30 text-card-insight;
+  }
+
+  .card-feature {
+    @apply bg-card-feature/10 border-card-feature/30 text-card-feature;
+  }
+
+  .card-roadmap {
+    @apply bg-card-roadmap/10 border-card-roadmap/30 text-card-roadmap;
+  }
+
+  .card-note {
+    @apply bg-card-note/10 border-card-note/30 text-card-note;
+  }
+
+  .card-ai {
+    @apply bg-card-ai/10 border-card-ai/30 text-card-ai;
+  }
+}

@@ -1,0 +1,12 @@
+export { default as Navbar } from './Navbar';
+export { default as HeroSection } from './HeroSection';
+export { default as TrustBar } from './TrustBar';
+export { default as Fleet } from './Fleet';
+export { default as HowItWorks } from './HowItWorks';
+export { default as WhyChooseUs } from './WhyChooseUs';
+export { default as FeaturedDeal } from './FeaturedDeal';
+export { default as Reviews } from './Reviews';
+export { default as CorporateCTA } from './CorporateCTA';
+export { default as Footer } from './Footer';
+export { default as BookingModal } from './BookingModal';
+export { default as WhatsAppButton } from './WhatsAppButton';
