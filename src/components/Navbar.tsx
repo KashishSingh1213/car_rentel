@@ -35,13 +35,13 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
         {/* Logo - Full EON Neon Car Logo */}
         <motion.div 
-          className="cursor-pointer h-24"
+          className="cursor-pointer h-40"
           whileHover={{ scale: 1.08 }}
           transition={{ duration: 0.3 }}
         >
           <motion.img 
-            src="src/assets/eon.png"
-            alt="EON Premium Car Rental"
+            src="src/assets/keyo.png"
+            alt="KEYO MOBILITY SERVICES LLP"
             className="h-full object-contain drop-shadow-2xl"
             animate={{ 
               filter: [
